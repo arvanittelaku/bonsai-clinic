@@ -38,9 +38,9 @@ export const IMG = {
   services: ['1570172619644-dfd03ed5d881', '1515377905703-c4788e51af15', '1612817288484-6f916006741a', '1540555700478-4be289fbecef'].map((id) => u(id, 1000, 1250)),
   gallery: [
     { id: '1600334089648-b0d9d3028eb2', tall: true },
-    { id: '1598440947619-2c35fc9aa908', tall: false },
-    { id: '1620916566398-39f1143ab7be', tall: true },
-    { id: '1556228578-8c89e6adf883', tall: false },
+    { id: '1596755389378-c31d21fd1273', tall: false },
+    { id: '1552693673-1bf958298935', tall: true },
+    { id: '1487412947147-5cebf100ffc2', tall: false },
     { id: '1519824145371-296894a0daa9', tall: false },
     { id: '1544161515-4ab6ce6db874', tall: true },
   ].map((g) => ({ thumb: u(g.id, 800, g.tall ? 1000 : 560), full: u(g.id, 1800), tall: g.tall })),
@@ -89,7 +89,7 @@ export const T = {
       kicker: 'Galeria',
       title: 'Qetësi, kujdes, rezultate.',
       note: 'Fotografi ilustruese për këtë propozim. Do të zëvendësohen me fotografi të klinikës.',
-      alts: ['Trajtim relaksues me gurë', 'Produkte për kujdesin e lëkurës', 'Krem për trup mbi peshqir', 'Produkt kozmetik mes kaktusëve', 'Masazh profesional', 'Trajtim relaksues me vaj'],
+      alts: ['Trajtim relaksues me gurë', 'Maskë natyrale për fytyrën', 'Trajtim profesional i fytyrës', 'Grim profesional', 'Masazh profesional', 'Trajtim relaksues me vaj'],
     },
     reviews: {
       kicker: 'Vlerësimet',
@@ -153,7 +153,7 @@ export const T = {
       kicker: 'Gallery',
       title: 'Calm, care, results.',
       note: "Illustrative photography for this proposal. To be replaced with the clinic's own photos.",
-      alts: ['Relaxing hot stone treatment', 'Skin care products', 'Body lotion on a towel', 'Cosmetic product among cacti', 'Professional massage', 'Relaxing oil treatment'],
+      alts: ['Relaxing hot stone treatment', 'Natural face mask', 'Professional facial treatment', 'Professional make-up', 'Professional massage', 'Relaxing oil treatment'],
     },
     reviews: {
       kicker: 'Reviews',
